@@ -1,16 +1,53 @@
-# React + Vite
+# Invoice Builder
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive Invoice Builder application developed using React JS and TailwindCSS. Users can create invoices dynamically, add multiple line items, calculate totals automatically, and export invoices as PDF files.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+# Features
 
-## React Compiler
+- Add client details
+- Add/Edit/Delete invoice items
+- Automatic subtotal calculation
+- Automatic tax calculation
+- Grand total generation
+- Export invoice as PDF
+- Responsive UI design
+- React Hooks state management
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+# Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- React JS
+- TailwindCSS
+- React Hooks
+- jsPDF
+- html2canvas
+- Vite
+
+---
+
+# Project Structure
+
+src/
+│
+├── components/
+│   ├── Header.jsx
+│   ├── ClientForm.jsx
+│   ├── InvoiceTable.jsx
+│   ├── Totals.jsx
+│   └── PDFButton.jsx
+│
+├── App.jsx
+├── main.jsx
+└── index.css
+
+---
+
+# Installation
+
+## Clone Repository
+
+```bash
+git clone <repository-url>
